@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Andrei Benuzh — green building and standards expert</title>
-<meta name="description" content="Andrei Benuzh: PhD in engineering, developer of 10+ national green building standards (GOST R), BREEAM International Assessor, Deputy Chair of the Green Construction Council of Uzbekistan.">
+<title>Andrei Benuzh: leading expert in green building and green standards</title>
+<meta name="description" content="Andrei Benuzh: leading expert in green building, Deputy Chair of the Green Construction Council of Uzbekistan, PhD in engineering, Associate Professor, developer of 10+ national green standards (GOST R).">
 <link rel="canonical" href="https://abenuzh.ru/en/">
 <link rel="alternate" hreflang="ru" href="https://abenuzh.ru/">
 <link rel="alternate" hreflang="en" href="https://abenuzh.ru/en/">
+<link rel="alternate" hreflang="uz" href="https://abenuzh.ru/uz/">
 <link rel="alternate" hreflang="x-default" href="https://abenuzh.ru/">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Andrei Benuzh — green building and standards expert">
-<meta property="og:description" content="Andrei Benuzh: PhD in engineering, developer of 10+ national green building standards (GOST R), BREEAM International Assessor, Deputy Chair of the Green Construction Council of Uzbekistan.">
+<meta property="og:title" content="Andrei Benuzh: leading expert in green building and green standards">
+<meta property="og:description" content="Andrei Benuzh: leading expert in green building, Deputy Chair of the Green Construction Council of Uzbekistan, PhD in engineering, Associate Professor, developer of 10+ national green standards (GOST R).">
 <meta property="og:url" content="https://abenuzh.ru/en/">
 <meta property="og:image" content="https://abenuzh.ru/andrey-benuzh.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,15 +25,19 @@
 body{margin:0;font-family:'Geist',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);
 font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.w{max-width:1120px;margin:0 auto;padding:0 28px}
-header.top{position:absolute;top:0;left:0;right:0;z-index:2}
-header.top .w{display:flex;justify-content:space-between;align-items:center;height:72px;color:#e9e4d4;font-size:14px;letter-spacing:.08em}
-header.top a{text-decoration:none;border:1px solid rgba(201,162,39,.5);padding:6px 12px;border-radius:999px}
-.hero{background:radial-gradient(1200px 600px at 85% 10%,#1d5a3b 0%,var(--g) 55%);color:#f3efe3;padding:120px 0 72px}
-.hero .w{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
-.kicker{color:var(--gold);text-transform:uppercase;letter-spacing:.18em;font-size:13px;font-weight:600}
-h1{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(44px,6vw,76px);line-height:1.02;margin:14px 0 20px}
-.lead{font-size:19px;color:#d9d3c2;max-width:620px;margin:0 0 22px}
+.w{max-width:1120px;margin:0 auto;padding:0 28px;position:relative}
+header.top{position:absolute;top:0;left:0;right:0;z-index:3}
+header.top .w{display:flex;justify-content:flex-end;align-items:center;gap:8px;height:72px;color:#e9e4d4;font-size:13px;letter-spacing:.08em}
+header.top a{text-decoration:none;border:1px solid rgba(201,162,39,.45);padding:5px 11px;border-radius:999px}
+header.top a.on{background:var(--gold);color:#1a1606;border-color:var(--gold)}
+header.top .back{margin-right:auto}
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 600px at 85% 10%,#1d5a3b 0%,var(--g) 55%);color:#f3efe3;padding:120px 0 72px}
+.hero .w{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;z-index:1}
+.orn{position:absolute;pointer-events:none;z-index:0}
+.kicker{color:var(--gold);text-transform:uppercase;letter-spacing:.16em;font-size:13px;font-weight:600}
+h1{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(44px,6vw,76px);line-height:1.02;margin:14px 0 14px}
+.badge{font-family:'Playfair Display',Georgia,serif;font-size:21px;line-height:1.35;color:#ecd98f;margin:0 0 20px;max-width:640px}
+.lead{font-size:18px;color:#d9d3c2;max-width:640px;margin:0 0 22px}
 .roles{list-style:none;padding:0;margin:0 0 30px;color:#efe9da}
 .roles li{padding:6px 0 6px 22px;position:relative}
 .roles li:before{content:"";position:absolute;left:0;top:16px;width:10px;height:1px;background:var(--gold)}
@@ -40,15 +45,16 @@ h1{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;height:52px;padding:0 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
 .btn.p{background:var(--gold);color:#1a1606}.btn.s{border:1px solid rgba(243,239,227,.4);color:#f3efe3}
+.btn.d{border:1px solid var(--g);color:var(--g)}
 .photo{position:relative}
-.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:18px;display:block;
+.photo img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:18px;display:block;
 box-shadow:0 30px 60px rgba(0,0,0,.35)}
-.photo:after{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid rgba(201,162,39,.55);border-radius:22px;z-index:-1}
+.photo:after{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid rgba(201,162,39,.55);border-radius:22px;z-index:0}
 .stats{background:var(--g2);color:#f3efe3}
 .stats .w{display:grid;grid-template-columns:repeat(4,1fr)}
 .stat{padding:30px 18px;border-left:1px solid rgba(255,255,255,.08)}
 .stat:first-child{border-left:0}
-.stat b{display:block;font-family:'Playfair Display',Georgia,serif;font-size:34px;color:var(--gold);font-weight:600}
+.stat b{display:block;font-family:'Playfair Display',Georgia,serif;font-size:38px;color:var(--gold);font-weight:600}
 .stat span{font-size:14px;color:#cfc8b6}
 section.s{padding:84px 0;border-bottom:1px solid var(--line)}
 h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(30px,3.4vw,42px);margin:0 0 34px;color:var(--g)}
@@ -56,56 +62,87 @@ h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(
 .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
 .card h3{margin:0 0 10px;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
 .card p{margin:0;font-size:16px}
-.card a,.list a,.pub a{color:var(--g);text-decoration-color:var(--gold);text-underline-offset:3px}
-.list{list-style:none;padding:0;margin:0;counter-reset:n}
-.list li{padding:18px 0 18px 56px;border-top:1px solid var(--line);position:relative}
-.list li:before{counter-increment:n;content:counter(n,decimal-leading-zero);position:absolute;left:0;top:18px;
-font-family:'Playfair Display',Georgia,serif;color:var(--gold);font-size:20px}
+.card a,.facts a,.pub a,.media a{color:var(--g);text-decoration-color:var(--gold);text-underline-offset:3px}
+.facts{list-style:none;padding:0;margin:0}
+.facts li{padding:18px 0;border-top:1px solid var(--line)}
+.facts b{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
 .rows{margin:0;padding:0;list-style:none}
 .rows li{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:14px 0;border-top:1px solid var(--line)}
 .rows .y{color:var(--mut);font-size:15px;font-variant-numeric:tabular-nums}
 .rows .o{font-weight:600}.rows .r{display:block;color:var(--mut);font-size:15px}
-.pub{margin:0;padding:0 0 0 18px}.pub li{padding:6px 0}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:30px}
+.gal a{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;transition:transform .2s,box-shadow .2s}
+.gal a:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(15,51,36,.12)}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:6px;display:block;background:#eee}
+.gal b{display:block;margin:10px 4px 2px;color:var(--g);font-size:15px}.gal span{display:block;margin:0 4px 4px;color:var(--mut);font-size:13px;line-height:1.4}
+.hint{color:var(--mut);font-size:14px;margin:-18px 0 26px}
+.pub p{margin:0 0 18px}
 .more{margin-top:22px;font-size:15px;color:var(--mut)}
 .more a{color:var(--g)}
 .contact{background:var(--g);color:#f3efe3;padding:84px 0}
 .contact h2{color:#f3efe3}.contact p{color:#d9d3c2;max-width:640px}
 .contact .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .contact .links a{border:1px solid rgba(201,162,39,.6);border-radius:999px;padding:10px 18px;text-decoration:none;font-size:15px}
+.mhero{background:var(--g);color:#f3efe3;padding:120px 0 56px}
+.mhero h1{font-size:clamp(38px,5vw,60px)}.mhero p{color:#d9d3c2;max-width:720px}
+.media h2{margin:56px 0 10px;font-size:30px}
+.media ul{list-style:none;margin:0;padding:0}
+.media li{display:grid;grid-template-columns:110px 220px 1fr;gap:18px;padding:12px 0;border-top:1px solid var(--line);font-size:16px}
+.media .y{color:var(--mut);font-variant-numeric:tabular-nums;font-size:15px}
+.media .e{font-weight:600}.media .f{color:var(--mut);font-size:14px}
+.path{background:var(--g);color:#f3efe3;padding:84px 0;position:relative;overflow:hidden}
+.path h2{color:#f3efe3;max-width:820px}
+.route{display:grid;grid-template-columns:1fr 90px 1fr;align-items:stretch}
+.leg{border:1px solid rgba(201,162,39,.35);border-radius:16px;padding:30px;background:rgba(255,255,255,.03)}
+.leg.now{border-color:var(--gold);background:rgba(201,162,39,.08)}
+.leg .c{font-family:'Playfair Display',Georgia,serif;font-size:34px;color:var(--gold)}
+.leg .yr{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cfc8b6}
+.leg h3{margin:8px 0 14px;font-size:19px;color:#fff}
+.leg ul{list-style:none;margin:0;padding:0}.leg li{padding:8px 0 8px 22px;position:relative;color:#ddd6c4;font-size:16px;border-top:1px solid rgba(255,255,255,.07)}
+.leg li:before{content:"";position:absolute;left:0;top:18px;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.arrow{display:flex;align-items:center;justify-content:center}
+.arrow svg{width:70px;height:70px}
+.col{position:absolute;left:44%;width:112%;top:-160px;bottom:-110px;z-index:0;pointer-events:none}
+.globe{position:absolute;z-index:-1;pointer-events:none;max-width:none}
+.vlabel{background:#111;color:#fff;font:600 22px/1.3 system-ui;padding:22px 28px}
 footer{padding:26px 0;color:var(--mut);font-size:14px}
-@media(max-width:900px){.hero .w,.two{grid-template-columns:1fr}.photo{max-width:380px}.cards{grid-template-columns:1fr}
-.stats .w{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0}.hero{padding-top:96px}}
+@media(max-width:900px){.route{grid-template-columns:1fr}.arrow{transform:rotate(90deg);padding:10px 0}.hero .w,.two{grid-template-columns:1fr}.photo{max-width:380px}.cards{grid-template-columns:1fr}
+.stats .w{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0}.hero{padding-top:96px}.gal{grid-template-columns:1fr 1fr}
+.media li{grid-template-columns:1fr;gap:2px}}
 @media(max-width:520px){.rows li{grid-template-columns:1fr;gap:2px}body{font-size:16px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Andrei Benuzh", "alternateName": ["Андрей Бенуж", "Andrei Benuzh", "Andrey Benuzh", "Бенуж Андрей Александрович"], "url": "https://abenuzh.ru/en/", "image": "https://abenuzh.ru/andrey-benuzh.jpg", "jobTitle": "Deputy Chair, Green Construction Council of Uzbekistan", "email": "mailto:abenuzh@gmail.com", "knowsAbout": ["green building", "BREEAM", "LEED", "DGNB", "EDGE", "GOST R 70346-2022", "GOST 35329-2026", "green finance", "green taxonomy"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Moscow State University of Civil Engineering"}, {"@type": "CollegeOrUniversity", "name": "University of Central Lancashire"}], "worksFor": {"@type": "Organization", "name": "ABGREEN", "url": "https://abgreen.ru/"}, "sameAs": ["https://www.linkedin.com/in/andrei-benuzh", "https://t.me/ABGreenStandart", "https://orcid.org/0000-0001-6058-4974", "https://www.scopus.com/authid/detail.uri?authorId=55924719500", "https://www.elibrary.ru/author_profile.asp?authorid=767166", "https://abgreen.ru/andrey-benuzh", "https://abgreen.ru/en/andrey-benuzh", "https://taqu.uz/yashil-qurilish-kengash-tarkibi"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Andrei Benuzh", "alternateName": ["Андрей Бенуж", "Andrei Benuzh", "Andrey Benuzh", "Andrey Benuj", "Бенуж Андрей Александрович"], "url": "https://abenuzh.ru/en/", "image": "https://abenuzh.ru/andrey-benuzh.jpg", "jobTitle": "Deputy Chair, Green Construction Council of Uzbekistan", "email": "mailto:abenuzh@gmail.com", "knowsAbout": ["«зелёное» строительство", "«зелёные» стандарты", "ГОСТ Р «зелёные» стандарты", "устойчивое развитие", "yashil qurilish", "green building", "green standards", "BREEAM", "LEED", "DGNB", "GOST R 70346-2022", "GOST 35329-2026", "green finance", "green taxonomy", "greenwashing", "life cycle cost"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Moscow State University of Civil Engineering"}, {"@type": "CollegeOrUniversity", "name": "University of Central Lancashire"}], "sameAs": ["https://www.linkedin.com/in/andrei-benuzh", "https://orcid.org/0000-0001-6058-4974", "https://www.scopus.com/authid/detail.uri?authorId=55924719500", "https://www.elibrary.ru/author_profile.asp?authorid=767166", "https://taqu.uz/yashil-qurilish-kengash-tarkibi", "https://uawards.ru/jury/andrey-benuzh"]}</script>
 </head>
 <body>
-<header class="top"><div class="w"><span>ABENUZH.RU</span><a href="/" hreflang="ru">RU</a></div></header>
+<header class="top"><div class="w"><a href="/" hreflang="ru">RU</a><a href="/en/" hreflang="en" class=on>EN</a><a href="/uz/" hreflang="uz">UZ</a></div></header>
 <section class="hero"><div class="w">
 <div>
-<div class="kicker">Green building · standards · certification</div>
+<div class="kicker">Green: technologies · standards · buildings · economics</div>
 <h1>Andrei Benuzh</h1>
-<p class="lead">I develop green building standards and assess buildings against them. I help developers, banks and governments move from declarations to measurable criteria: standard, certification, green finance.</p>
-<ul class="roles"><li>Candidate of Technical Sciences (PhD equivalent), Associate Professor</li><li>Advisor, Russian Academy of Architecture and Construction Sciences</li><li>Deputy Chair, <a href="https://taqu.uz/yashil-qurilish-kengash-tarkibi" target="_blank" rel="noopener">Green Construction Council of Uzbekistan</a></li></ul>
-<div class="btns"><a class="btn p" href="https://t.me/abenuzh" target="_blank" rel="noopener">Message on Telegram</a><a class="btn s" href="https://t.me/ABGreenStandart" target="_blank" rel="noopener">Channel on green standards</a></div>
+<p class="badge">Initiator and developer of Russia's national green standards system. Leading expert in green building, the first Russian scientist in the field of green building standards.</p>
+<p class="lead">I built the system of national green standards in Russia and now I am implementing it in Uzbekistan. These standards are used to assess buildings, territories and products, and they share one goal: a living environment that is safe for human health and gentle to nature. I help governments, banks, developers and manufacturers move from declarations to measurable criteria and green finance.</p>
+<ul class="roles"><li>Deputy Chair, <a href="https://taqu.uz/yashil-qurilish-kengash-tarkibi" target="_blank" rel="noopener">Green Construction Council of Uzbekistan</a></li><li>Advisor, Russian Academy of Architecture and Construction Sciences</li><li>Candidate of Technical Sciences (PhD equivalent), Associate Professor</li></ul>
+<div class="btns"><a class="btn p" href="https://t.me/abenuzh" target="_blank" rel="noopener">Message on Telegram</a><a class="btn s" href="/media/">Media coverage</a></div>
 </div>
-<div class="photo"><img src="../andrey-benuzh.jpg" alt="Andrei Benuzh" width="600" height="750"></div>
+<div class="photo"><img src="/andrey-benuzh.jpg" alt="Andrei Benuzh" width="600" height="750"></div>
 </div></section>
-<div class="stats"><div class="w"><div class="stat"><b>17 years</b><span>in green building</span></div><div class="stat"><b>10+</b><span>national GOST R standards</span></div><div class="stat"><b>300,000+ m²</b><span>assessed against green standards in 2024–2025</span></div><div class="stat"><b>50+</b><span>research publications</span></div></div></div>
-<section class="s"><div class="w"><h2>What I do now</h2><div class="cards"><div class="card"><h3>Uzbekistan</h3><p>Deputy Chair of the <a href="https://taqu.uz/yashil-qurilish-kengash-tarkibi" target="_blank" rel="noopener">Green Construction Council of Uzbekistan</a>, established by <a href="https://lex.uz/ru/docs/7607191" target="_blank" rel="noopener">Presidential Resolution PP-209 of 1 July 2025</a>: standards, certification and training. Scientific supervisor of PhD research on certification of apartment buildings in New Tashkent.</p></div><div class="card"><h3>ABGREEN</h3><p>Green building assessment and certification against national standards, advisory for developers. 10 contracts with four developers, nine properties, more than 300,000 m² (2024–2025).</p></div><div class="card"><h3>Research</h3><p>Doctoral research on the sustainability of the investment and construction market and eco-real estate; papers and conference talks.</p></div></div></div></section>
-<section class="s"><div class="w"><h2>Standards and green finance</h2><ol class="list"><li>Initiator of Rosstandart Technical Committee TC 366, Green Technologies for the Built Environment (2016), and developer of the national green standards system.</li><li>Methodology of GOST R 70346-2022 for green apartment buildings: the basis of a subsidy programme that cut project finance rates for green housing to 2%, and of the interstate standard GOST 35329-2026, in force in Uzbekistan since 1 July 2026.</li><li>Co-author of the construction and ecotourism criteria of Russia's green finance taxonomy (Government Resolution No. 1587); worked with the Bank of Russia, the Ministry of Construction and VEB.RF.</li><li>Developer of GOST R 58875-2020 (green roofs), GOST R 59370-2021 (planting material), GOST R 70319-2022 (rainwater harvesting), GOST R 70339-2022 (green finance in construction).</li><li>Draft national standard for green commercial buildings: 77 criteria, final draft submitted to Technical Committee TC 465 (2026).</li></ol></div></section>
+<div class="stats"><div class="w"><div class="stat"><b>20+ years</b><span>in green building</span></div><div class="stat"><b>10+</b><span>national green standards (GOST R)</span></div><div class="stat"><b>80+</b><span>research papers and articles</span></div><div class="stat"><b>20+</b><span>buildings assessed</span></div></div></div>
+<section class="s"><div class="w"><h2>What I do now</h2><div class="cards"><div class="card"><h3>Uzbekistan</h3><p>Deputy Chair of the <a href="https://taqu.uz/yashil-qurilish-kengash-tarkibi" target="_blank" rel="noopener">Green Construction Council of Uzbekistan</a>, established by <a href="https://lex.uz/ru/docs/7607191" target="_blank" rel="noopener">Presidential Resolution PP-209 of 1 July 2025</a>. Implementing green standards, certification and professional training. The interstate standard GOST 35329-2026, based on my methodology, has been in force in Uzbekistan since 1 July 2026.</p></div><div class="card"><h3>Research</h3><p>Doctoral research: implementing green standards in Uzbekistan and adapting them to international requirements and the regional climate. I bring together human health, nature conservation and a comfortable living environment. Scientific supervisor of PhD research on the synergetic effect of green certification of apartment buildings in New Tashkent.</p></div><div class="card"><h3>Expert community</h3><p>Chair of the RGUD Committee on Sustainable Development and Green Construction. Member of the RSPP Committee on Ecology and Climate Policy. Member of the expert council of Russia's national project «Ecology» (ecotourism). Member of a working group of Russia's «regulatory guillotine» reform. <a href="https://uawards.ru/jury/andrey-benuzh" target="_blank" rel="noopener">Jury member, URBAN Awards</a>. Advisory on green standards, green claims and green finance.</p></div></div></div></section>
 <section class="s"><div class="w two">
-<div><h2>Career</h2><ul class="rows"><li><span class="y">2025 — now</span><span><span class="o">Green Construction Council of Uzbekistan</span><span class="r">Deputy Chair</span></span></li><li><span class="y">2022 — now</span><span><span class="o">ABGREEN</span><span class="r">Director of Business Development</span></span></li><li><span class="y">2024 — 2026</span><span><span class="o">CORE.XP (formerly CBRE Russia)</span><span class="r">Director, Sustainability & Environmental Certification</span></span></li><li><span class="y">2020 — 2023</span><span><span class="o">DOM.RF</span><span class="r">Sustainable Construction & Standards Lead</span></span></li><li><span class="y">2019 — 2026</span><span><span class="o">HSE University, Institute for Construction and Housing</span><span class="r">Head of Laboratory, Deputy Director</span></span></li><li><span class="y">2009 — 2024</span><span><span class="o">Moscow State University of Civil Engineering (MGSU)</span><span class="r">Head, Green Standards Centre and Laboratory</span></span></li></ul></div>
-<div><h2>International certification</h2><ul class="rows"><li><span class="y">2012</span><span>BREEAM International Assessor, BRE Global (UK)</span></li><li><span class="y">2012</span><span>DGNB Registered Professional (Germany)</span></li><li><span class="y">2014</span><span>LEED v4 training, BD+C and O+M, USGBC</span></li><li><span class="y">2014</span><span>BREEAM assessment: Radisson Blu Resort & Congress Centre, Sochi, 51,800 m²</span></li><li><span class="y">2017</span><span>BREEAM Accredited Professional (AP)</span></li></ul></div>
+<div><h2>Standards</h2><ul class="facts"><li><b>TC 366</b>Initiator of Rosstandart Technical Committee TC 366, Green Technologies for the Built Environment and Green Innovative Products (2016), and developer of the national green standards system.</li><li><b>Housing</b>Methodology of GOST R 70346-2022 for green apartment buildings, which became the basis of the interstate standard GOST 35329-2026, in force in Uzbekistan since 1 July 2026.</li><li><b>Technologies</b>Developer of GOST R 58875-2020 (green roofs), GOST R 59370-2021 (planting material), GOST R 70319-2022 (rainwater harvesting), GOST R 71332-2024 (vertical facade greening).</li><li><b>Finance</b>Developer of GOST R 70339-2022, Green Finance for Sustainable Construction: the rules by which banks and investors recognise a construction project as green.</li><li><b>Offices</b>Draft national standard for green commercial buildings: 77 criteria, final draft submitted to Technical Committee TC 465 (2026).</li></ul></div>
+<div><h2>Economics and public policy</h2><ul class="facts"><li><b>Finance</b>A state subsidy programme for green housing is built on the GOST R 70346-2022 methodology: developers receive project finance at a reduced rate.</li><li><b>Taxonomy</b>Co-author of the construction and ecotourism criteria of Russia's green finance taxonomy (Government Resolution No. 1587); worked with the Bank of Russia, the Ministry of Construction and VEB.RF.</li><li><b>Greenwashing</b>Contributed to the Russian Federal Antimonopoly Service (FAS) Recommendations on preventing greenwashing (2024): spoke at the FAS Expert Council, and the provision on green standards and green construction was included in the final text.</li><li><b>Life cycle</b>Author of Russia's only methodology for assessing a building's life cycle cost including total costs of ownership, developed for the National Association of Designers. It shows what a building costs over its whole service life, not only at construction.</li></ul></div>
 </div></section>
+<section class="s"><div class="w"><h2>International qualifications</h2><p class="hint">Click a certificate to open it in full.</p><div class="gal"><a href="/cert/breeam.jpg" target="_blank" rel="noopener"><img src="/cert/breeam.jpg" alt="BREEAM International: BREEAM certificate: Radisson Blu, Sochi (2014), licensed assessor Andrei Benuzh" loading="lazy"><b>BREEAM International</b><span>BREEAM certificate: Radisson Blu, Sochi (2014), licensed assessor Andrei Benuzh</span></a><a href="/cert/dgnb.jpg" target="_blank" rel="noopener"><img src="/cert/dgnb.jpg" alt="DGNB: DGNB Registered Professional (Germany, 2012)" loading="lazy"><b>DGNB</b><span>DGNB Registered Professional (Germany, 2012)</span></a><a href="/cert/leed-bdc.jpg" target="_blank" rel="noopener"><img src="/cert/leed-bdc.jpg" alt="LEED v4 BD+C: USGBC training (USA, 2014)" loading="lazy"><b>LEED v4 BD+C</b><span>USGBC training (USA, 2014)</span></a><a href="/cert/leed-om.jpg" target="_blank" rel="noopener"><img src="/cert/leed-om.jpg" alt="LEED v4 O+M: USGBC training (USA, 2014)" loading="lazy"><b>LEED v4 O+M</b><span>USGBC training (USA, 2014)</span></a></div><ul class="rows"><li><span class="y">2012</span><span>BREEAM International Assessor, BRE Global (UK)</span></li><li><span class="y">2012</span><span>DGNB Registered Professional (Germany)</span></li><li><span class="y">2014</span><span>LEED v4 training, BD+C and O+M, USGBC (USA)</span></li><li><span class="y">2014</span><span>BREEAM assessment: Radisson Blu Resort & Congress Centre, Sochi, 51,800 m²</span></li><li><span class="y">2017</span><span>BREEAM Accredited Professional (AP)</span></li></ul></div></section>
 <section class="s"><div class="w two">
-<div><h2>Education and titles</h2><ul class="rows"><li><span class="y">2020</span><span>Associate Professor</span></li><li><span class="y">2016</span><span>Advisor, Russian Academy of Architecture and Construction Sciences</span></li><li><span class="y">2013</span><span>Candidate of Technical Sciences (PhD equivalent), MGSU: life cycle modelling of green buildings</span></li><li><span class="y">2012</span><span>MSc Sustainable Development, University of Central Lancashire (UK)</span></li><li><span class="y">2010</span><span>Civil Engineering degree with honours, MGSU; accredited at MEng level by the JBM (ICE / IStructE)</span></li></ul></div>
-<div><h2>Publications and media</h2><ul class="pub"><li><a href="https://rcmm.ru/svoy-dom-nedvizhimost/75584-nedvizhimost-v-2026-m-konec-jery-sverhpotreblenija-porodil-haby-vpechatlenij-doma-v-narezku-i-ofisnuju-jempatiju.html" target="_blank" rel="noopener">Stroitelstvo.RU</a>: the year 2026 in real estate, section on the green agenda</li><li>Three papers on eco-real estate and life cycle cost: 5th National Conference, Penza State University of Architecture and Construction (2026)</li><li>The process of adaptation of green standards BREEAM International in Russia. MATEC Web of Conferences 193 (2018)</li><li>Development of Green Standards for Construction in Russia. Procedia Engineering 153 (2016)</li></ul><p class="more">Profiles: <a href="https://www.elibrary.ru/author_profile.asp?authorid=767166" target="_blank" rel="noopener">eLibrary</a> · <a href="https://orcid.org/0000-0001-6058-4974" target="_blank" rel="noopener">ORCID</a> · <a href="https://www.scopus.com/authid/detail.uri?authorId=55924719500" target="_blank" rel="noopener">Scopus</a></p><p class="more"><a href="https://abgreen.ru/en/andrey-benuzh" target="_blank" rel="noopener">Full timeline since 2004 on abgreen.ru</a></p></div>
+<div><h2>Career</h2><ul class="rows"><li><span class="y">2025 — now</span><span><span class="o">Green Construction Council of Uzbekistan</span><span class="r">Deputy Chair</span></span></li><li><span class="y">2024 — 2026</span><span><span class="o">CORE.XP (formerly CBRE Russia)</span><span class="r">Director, Sustainability & Environmental Certification</span></span></li><li><span class="y">2022 — 2026</span><span><span class="o">ABGREEN</span><span class="r">Director of Business Development</span></span></li><li><span class="y">2020 — 2023</span><span><span class="o">DOM.RF</span><span class="r">Sustainable Construction & Standards Lead</span></span></li><li><span class="y">2019 — 2026</span><span><span class="o">HSE University, Institute for Construction and Housing</span><span class="r">Head of Laboratory, Deputy Director</span></span></li><li><span class="y">2017 — 2018</span><span><span class="o">Strelka KB</span><span class="r">Head of Standardization: Integrated Territorial Development Standard</span></span></li><li><span class="y">2009 — 2024</span><span><span class="o">Moscow State University of Civil Engineering (MGSU)</span><span class="r">Head, Green Standards Centre and Laboratory</span></span></li></ul></div>
+<div><h2>Education and titles</h2><ul class="rows"><li><span class="y">2020</span><span>Associate Professor in Environmental Safety of Construction and Urban Services</span></li><li><span class="y">2016</span><span>Advisor, Russian Academy of Architecture and Construction Sciences</span></li><li><span class="y">2013</span><span>Candidate of Technical Sciences (PhD equivalent), MGSU: life cycle modelling of green buildings</span></li><li><span class="y">2012</span><span>MSc Sustainable Development, University of Central Lancashire (UK)</span></li><li><span class="y">2010</span><span>Civil Engineering degree with honours, MGSU; accredited at MEng level by the JBM (ICE / IStructE)</span></li></ul></div>
 </div></section>
+<section class="s"><div class="w pub"><h2>Publications and media</h2><p>More than 80 research papers and articles, including 28 papers in journals of the Russian Higher Attestation Commission list and 13 in Scopus. Regular expert commentary in Vedomosti, Business FM, RBC, Stroitelnaya Gazeta and industry media.</p>
+<div class="btns"><a class="btn d" href="/media/">All media coverage and videos (in Russian)</a></div><p class="more">Research profiles: <a href="https://www.elibrary.ru/author_profile.asp?authorid=767166" target="_blank" rel="noopener">eLibrary</a> · <a href="https://orcid.org/0000-0001-6058-4974" target="_blank" rel="noopener">ORCID</a> · <a href="https://www.scopus.com/authid/detail.uri?authorId=55924719500" target="_blank" rel="noopener">Scopus</a></p></div></section>
 <section class="contact" id="contact"><div class="w">
-<h2>Get in touch</h2><p>Advisory on green building standards, certification and green finance, speaking, expert commentary for media.</p>
-<div class="links"><a href="https://t.me/abenuzh" target="_blank" rel="noopener">Telegram @abenuzh</a><a href="mailto:abenuzh@gmail.com">abenuzh@gmail.com</a><a href="https://www.linkedin.com/in/andrei-benuzh" target="_blank" rel="noopener">LinkedIn</a><a href="https://t.me/ABGreenStandart" target="_blank" rel="noopener">@ABGreenStandart</a><a href="https://abgreen.ru/" target="_blank" rel="noopener">ABGREEN</a></div>
+<h2>Get in touch</h2><p>Advisory on green standards, green claims and green finance, speaking, expert commentary for media. Working with Uzbekistan, Russia and the CIS.</p>
+<div class="links"><a href="https://t.me/abenuzh" target="_blank" rel="noopener">Telegram @abenuzh</a><a href="mailto:abenuzh@gmail.com">abenuzh@gmail.com</a><a href="https://www.linkedin.com/in/andrei-benuzh" target="_blank" rel="noopener">LinkedIn</a></div>
 </div></section>
 <footer><div class="w">© 2026 Andrei Benuzh · abenuzh.ru</div></footer>
 </body>
